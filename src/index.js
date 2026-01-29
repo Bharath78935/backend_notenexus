@@ -36,7 +36,7 @@ app.use((req, res, next) => {
 
     // Middleware
     app.use(cors({
-      origin: 'https://frontend-notenexus.vercel.app',
+      origin: 'https://bharath78935.github.io/frontend_notenexus/',
       credentials: true,
       methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'],
       allowedHeaders: ['Content-Type', 'Authorization']
